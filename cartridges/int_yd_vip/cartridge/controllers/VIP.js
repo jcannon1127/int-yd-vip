@@ -27,7 +27,7 @@ function tierInfo(tier) {
             id: 'gold',
             name: 'Gold',
             priceLabel: Site.getCustomPreferenceValue('vipGoldPriceLabel') || '$30/month',
-            welcomeCode: Site.getCustomPreferenceValue('vipGoldWelcomeCode') || 'WELCOME80',
+            welcomeCode: Site.getCustomPreferenceValue('vipGoldWelcomeCode') || 'SET-vipGoldWelcomeCode',
             welcomePct: '80%'
         };
     }
@@ -35,7 +35,7 @@ function tierInfo(tier) {
         id: 'silver',
         name: 'Silver',
         priceLabel: Site.getCustomPreferenceValue('vipSilverPriceLabel') || '$15/month',
-        welcomeCode: Site.getCustomPreferenceValue('vipSilverWelcomeCode') || 'WELCOME60',
+        welcomeCode: Site.getCustomPreferenceValue('vipSilverWelcomeCode') || 'SET-vipSilverWelcomeCode',
         welcomePct: '60%'
     };
 }
